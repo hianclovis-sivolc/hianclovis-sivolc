@@ -1,4 +1,4 @@
-<h2 align="left">Olá, eu sou o Clovis! 👋<br><br>Sou um desenvolvedor apaixonado por dar vida a ideias através de jogos e códigos. Adoro criar algoritmos eficientes e encontrar soluções criativas para problemas complexos.<br><br>🛠️ Sobre mim<br><br>- 🎮 Game Dev: Criando jogos e experiências interativas usando o GDevelop.<br>- 📈 Gestão: Gerente de Projetos em formação através do **Google**.<br>- 🧠 Foco: Lógica de programação, organização de projetos e resolução de problemas.<br><br>-------------------------------------------------------------------------------------------------------<br><br>Hi, I'm Clovis! 👋<br><br>I'm a developer passionate about bringing ideas to life through games and code. I love building efficient algorithms and finding creative solutions to complex problems.<br><br>🛠️ About Me<br><br>- 🎮 Game Dev: Creating games and interactive experiences using GDevelop.<br>- 📈 Management: Project Manager in training through Google.<br>- 🧠 Focus: Programming logic, project organization, and problem-solving.</h2>
+<h2 align="left">Olá, eu sou o Clovis! 👋<br><br>Sou um desenvolvedor apaixonado por dar vida a ideias através de jogos e códigos. Adoro criar algoritmos eficientes e encontrar soluções criativas para problemas complexos.<br><br>🛠️ Sobre mim<br><br>- 🎮 Game Dev: Criando jogos e experiências interativas usando o GDevelop.<br>- 📈 Gestão: Gerente de Projetos em formação através do **Google**.<br>- 🧠 Foco: Lógica de programação, organização de projetos e resolução de problemas.<br><br>Hi, I'm Clovis! 👋<br><br>I'm a developer passionate about bringing ideas to life through games and code. I love building efficient algorithms and finding creative solutions to complex problems.<br><br>🛠️ About Me<br><br>- 🎮 Game Dev: Creating games and interactive experiences using GDevelop.<br>- 📈 Management: Project Manager in training through Google.<br>- 🧠 Focus: Programming logic, project organization, and problem-solving.</h2>
 
 ###
 
@@ -35,12 +35,6 @@
 
 ###
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="55" height="39" alt="instagram logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="55" height="39" alt="gmail logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="55" height="39" alt="discord logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="55" height="39" alt="linkedin logo"  />
-</div>
 
 ###
 
